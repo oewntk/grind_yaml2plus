@@ -53,7 +53,7 @@ This output conforms to the **YAML** standards.
 
 		<groupId>io.github.oewntk</groupId>
 		<artifactId>yaml2plus</artifactId>
-		<version>3.0.2</version>
+		<version>3.1.0</version>
 
 ## Dependencies
 
